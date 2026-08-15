@@ -1,0 +1,16 @@
+{
+  "name": "move-streamer",
+  "version": "0.0.1",
+  "description": "Simple Node streamer to call OpenAI streaming completions and re-emit as SSE",
+  "main": "index.js",
+  "scripts": {
+    "start": "node streamer/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.4.0"
+  }
+}
