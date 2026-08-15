@@ -1,0 +1,10 @@
+node_modules
+streamer/node_modules
+__pycache__
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv
+.git
+.gitignore
